@@ -1,6 +1,9 @@
-[![Chinese](https://img.shields.io/badge/lang-Chinese-blue)](README.zh-CN.md)
-
 ## Datasets on Satellite Computing with COTS Devices
+
+[![Total views](https://raw.githubusercontent.com/OPEN-TianSuan/.github/main/traffic/MobiCom24-SatelliteCOTS.svg)](https://github.com/OPEN-TianSuan/.github/blob/main/traffic/MobiCom24-SatelliteCOTS.csv "Cumulative recorded repository views; updated hourly")
+[![README](https://img.shields.io/badge/README-Chinese-blue?style=flat-square)](README.zh-CN.md)
+
+**English** | [Chinese](README.zh-CN.md)
 
 In this repository, we release the dataset and tools in MobiCom '24 paper, [*Deciphering the Enigma of Satellite Computing with COTS Devices: Measurement and Analysis*](https://arxiv.org/abs/2401.03435). 
 Amidst the rapid growth of low-Earth orbit constellations, utilizing COTS computing devices as in-orbit computing units offers significant advantages: low cost, high performance, and reusability of software and hardware ecosystems. This paper aims to explore how to better utilize computational resources in orbit, considering the constraints of temperature and power consumption on satellite platforms.
